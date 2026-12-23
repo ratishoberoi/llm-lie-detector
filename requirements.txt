@@ -1,0 +1,10 @@
+# Versions this was tested with (Python 3.13, CUDA 13.0)
+torch==2.14.1
+transformers==5.27.1
+huggingface_hub==2.8.0
+numpy==2.5.5
+accelerate
+# only for re-training the probes
+scikit-learn==1.10.0
+pandas
+pyarrow

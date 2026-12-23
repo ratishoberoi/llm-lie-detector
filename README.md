@@ -67,7 +67,7 @@ for event in engine.ask("Who created the Python package httpx?"):
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
     Q["Your question"] --> M["Qwen3.5-4B<br/>32 layers"]
     M -->|"before word 1"| E["Early warning"]
     M -->|"each word"| W["Word risk +<br/>layer scan"]
